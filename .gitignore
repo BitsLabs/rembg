@@ -26,3 +26,7 @@ poetry.lock
 
 # Claude Code
 .claude/
+
+# Packed model weights
+/isnet-pack/
+/bria-pack/

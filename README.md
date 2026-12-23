@@ -21,6 +21,9 @@
     </a>
 </p>
 
+> [!NOTE]
+> This is a copy of [danielgatis/rembg](https://github.com/danielgatis/rembg) with one addition: [compact models for the browser](compact/README.md), which cut the ISNet download from 179 MB to 59 MB. The `rembg` package itself is unchanged. Please report problems with rembg to the original project.
+
 ## Sponsors
 
 <table>
